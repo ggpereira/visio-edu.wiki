@@ -2,6 +2,6 @@ Essa é uma aplicação web que permite aos usuários visualizar dados específi
 
 **Buscas por escolas:** O usuário pode rapidamente buscar pelo nome de uma escola por uma barra de pesquisa que conseguirá captar substrings e partes da palavra presentes no nome da instituição.
 
-**Visualização de gráficos e Índices de desempenho:** A aplicação irá utilizar dados abertos do INPE para o cálculo de índices relevantes e a construção de gráficos com esses mesmos índices gerados. Tudo estará disponível para a visualização e configuração do usuário que estiver utilizando a aplicação.
+**Visualização de gráficos e Índices de desempenho:** A aplicação irá utilizar dados abertos do INEP para o cálculo de índices relevantes e a construção de gráficos com esses mesmos índices gerados. Tudo estará disponível para a visualização e configuração do usuário que estiver utilizando a aplicação.
 
 **Padrões de Dados e correlacionamento com outras instituições:** A partir da coleta dos dados de cada escola, será possível identificar quais são os principais fatores que levam ao desempenho negativo ou positivo de um aluno de acordo com qualidades e defeitos de sua escola. Também será possível construir um “ranking” de desempenho que dirá como uma escola está em comparação com as outras do Brasil, e também quais tem atributos parecidos e como estão os alunos dessa que possui qualidades similares.
