@@ -6,4 +6,4 @@
 
 ![](https://i.ibb.co/C7sN5dD/Diagrama-ER-Simplificado.png)
 
-<p align="center">_(Diagrama ER simplificado, contendo somente chaves primárias e chaves estrangeiras)_</p>
+<p align="center">(Diagrama ER simplificado, contendo somente chaves primárias e chaves estrangeiras)</p>
