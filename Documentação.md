@@ -2,6 +2,6 @@
 <p align="justify">Aqui estarão disponíveis todos os documentos e artefatos desenvolvidos ao longo do desenvolvimento deste projeto. As atualizações serão realizadas a medida que forem necessárias.</p>
 
 1. [Documentação de Modelagem de Dados](https://docs.google.com/document/d/1KZX7uFkFwwsznyQoggOUA8tXsqVLRC4cFXEYoZZbn48/edit?usp=sharing)
-(Atualizado pela última vez em 01/09/2019)
+(_Atualizado pela última vez em 01/09/2019_)
 
 ![](https://i.ibb.co/C7sN5dD/Diagrama-ER-Simplificado.png)
