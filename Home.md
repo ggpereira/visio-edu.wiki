@@ -6,6 +6,10 @@ A API está disponível na seguinte URL: https://visioedu.appspot.com/
 
 1. [Documentação de Modelagem de Dados](https://docs.google.com/document/d/1KZX7uFkFwwsznyQoggOUA8tXsqVLRC4cFXEYoZZbn48/edit?usp=sharing)
 
+![](https://i.ibb.co/C7sN5dD/Diagrama-ER-Simplificado.png)
+
+**Dados Adicionais**
+
 **Disciplina:** Projeto de Software II
 <br/>
 **Professores:** Andrea Schwertner Charão e Celio Trois
