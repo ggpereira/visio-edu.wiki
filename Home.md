@@ -2,9 +2,13 @@
 
 A API está disponível na seguinte URL: https://visioedu.appspot.com/
 
-Disciplina: Projeto de Software II
+**Documentação**
+
+1. [Documentação de Modelagem de Dados](https://docs.google.com/document/d/1KZX7uFkFwwsznyQoggOUA8tXsqVLRC4cFXEYoZZbn48/edit?usp=sharing)
+
+**Disciplina:** Projeto de Software II
 <br/>
-Professores: Andrea Schwertner Charão e Celio Trois
+**Professores:** Andrea Schwertner Charão e Celio Trois
 <br/>
 Ano: 2019/2
 
