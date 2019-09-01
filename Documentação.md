@@ -5,4 +5,5 @@
 (_Atualizado pela última vez em 01/09/2019_)
 
 ![](https://i.ibb.co/C7sN5dD/Diagrama-ER-Simplificado.png)
-<p align="center">(Diagrama ER simplificado, contendo somente chaves primárias e chaves estrangeiras)</p>
+
+<p align="center">_(Diagrama ER simplificado, contendo somente chaves primárias e chaves estrangeiras)_</p>
