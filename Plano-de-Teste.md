@@ -1,7 +1,7 @@
 # Tarefa 1:
-<p align="justify">O que foi exibido quando acessou a aba "<b>Home</b>"? Se foram exibidos dados, eles são relativos a sua localização atual?
+O que foi exibido quando acessou a aba "<b>Home</b>"? Se foram exibidos dados, eles são relativos a sua localização atual?
 
-<h1>Tarefa 2:</h1>
+# Tarefa 2:
 Clique, dentro da aba "**Estatísticas**", na opção "**Busca por estados**" e realize uma consulta de dados acerca de algum estado. O que foi exibido? Houveram problemas?
 
 # Tarefa 3:
@@ -14,4 +14,4 @@ Como última tarefa da aba de "**Estatísticas**", acesse agora a opção "**Bus
 Acessando a aba "**Compare**" é possível selecionar uma escola e comparar dados entre uma escola desejada e sua cidade/estado (quando existem dados do ENEM referentes a escola). Tente acessar essa página e procurar por uma escola. O que foi exibido? Houveram erros?
 
 # Tarefa 6:
-Ainda nesta página, tente clicar alternadamente os botões "**Estado**" e "**Cidade**". Quando você clicou nesse botão, houveram problemas? Quais mudanças você notou?</p>
+Ainda nesta página, tente clicar alternadamente os botões "**Estado**" e "**Cidade**". Quando você clicou nesse botão, houveram problemas? Quais mudanças você notou?
