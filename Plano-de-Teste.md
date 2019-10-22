@@ -1,6 +1,5 @@
-<p align="justify">
 # Tarefa 1:
-O que foi exibido quando acessou a aba "**Home**"? Se foram exibidos dados, eles são relativos a sua localização atual?
+<p align="justify">O que foi exibido quando acessou a aba "**Home**"? Se foram exibidos dados, eles são relativos a sua localização atual?
 
 # Tarefa 2:
 Clique, dentro da aba "**Estatísticas**", na opção "**Busca por estados**" e realize uma consulta de dados acerca de algum estado. O que foi exibido? Houveram problemas?
