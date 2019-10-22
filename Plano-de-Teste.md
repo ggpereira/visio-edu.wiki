@@ -1,4 +1,5 @@
-<p align="justify"># Tarefa 1:
+<p align="justify">
+# Tarefa 1:
 O que foi exibido quando acessou a aba "**Home**"? Se foram exibidos dados, eles são relativos a sua localização atual?
 
 # Tarefa 2:
