@@ -1,7 +1,7 @@
 # Tarefa 1:
 <p align="justify">O que foi exibido quando acessou a aba "<b>Home</b>"? Se foram exibidos dados, eles são relativos a sua localização atual?
 
-# Tarefa 2:
+<h1>Tarefa 2:</h1>
 Clique, dentro da aba "**Estatísticas**", na opção "**Busca por estados**" e realize uma consulta de dados acerca de algum estado. O que foi exibido? Houveram problemas?
 
 # Tarefa 3:
